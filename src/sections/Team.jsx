@@ -14,6 +14,7 @@ export default function Team() {
               width="800"
               height="1000"
               loading="lazy"
+              style={person.muted ? { '--portrait-muted': person.muted } : undefined}
             />
             <div className="team-copy">
               <span className="team-role">{person.role}</span>

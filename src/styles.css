@@ -1443,8 +1443,9 @@ a {
   border-radius: 6px;
   object-fit: cover;
   background: var(--surface);
-  /* slightly muted until hover; at 0.7 the jump to full colour on hover was too big */
-  filter: saturate(0.8);
+  /* slightly muted until hover; at 0.7 the jump to full colour on hover was too big.
+     A founder can set his own value (`muted` in content.js) */
+  filter: saturate(var(--portrait-muted, 0.8));
   transition: filter 0.4s;
 }
 

@@ -177,6 +177,8 @@ export const team = {
       name: 'Zdeněk Janda',
       role: 'Co-founder',
       photo: '/images/zdenek-janda.jpg',
+      // colour before hover: 25 % less than the others (0.8), so the face is not so orange; full colour on hover
+      muted: 0.6,
       points: [
         'Aerospace engineering, CTU\u00a0in\u00a0Prague',
         'Theoretical physics, Charles University',
