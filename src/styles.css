@@ -1443,7 +1443,8 @@ a {
   border-radius: 6px;
   object-fit: cover;
   background: var(--surface);
-  filter: saturate(0.7);
+  /* slightly muted until hover; at 0.7 the jump to full colour on hover was too big */
+  filter: saturate(0.8);
   transition: filter 0.4s;
 }
 
